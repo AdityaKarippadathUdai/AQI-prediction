@@ -74,9 +74,11 @@ This project builds a machine-learning pipeline that **predicts AQI** from pollu
 ## 🏗️ Architecture
 
 <div align="center">
-
-<img src="docs/architecture.svg" alt="Animated system architecture of the AQI prediction pipeline" width="100%"/>
-
+  <img
+    src="./docs/architecture.svg"
+    alt="AQI Prediction System Architecture"
+    width="100%"
+  />
 </div>
 
 ### Pipeline stages
